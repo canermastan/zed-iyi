@@ -1,0 +1,12 @@
+[package]
+edition = "2021"
+name = "zed_iyi"
+publish = false
+version = "0.1.0"
+
+[lib]
+crate-type = ["cdylib"]
+path = "src/iyi.rs"
+
+[dependencies]
+zed_extension_api = "0.1.0"

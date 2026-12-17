@@ -1,0 +1,15 @@
+authors = ["Caner Mastan <jcanermastan@gmail.com>"]
+description = "iyi language support: Tree-sitter syntax highlighting and the iyi language server"
+id = "iyi"
+name = "iyi"
+repository = "https://github.com/canermastan/zed-iyi"
+schema_version = 1
+version = "0.1.0"
+
+[grammars.iyi]
+commit = "6320c964e406ac814654156a7ff8b5fa9982a1cd"
+repository = "https://github.com/canermastan/tree-sitter-iyi"
+
+[language_servers.iyi]
+language = "iyi"
+name = "iyi"
